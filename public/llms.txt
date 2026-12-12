@@ -1,0 +1,52 @@
+# IPTV 2 Telas
+
+> IPTV 2 Telas: IPTV para 2 telas simultâneas em 4K sem travamentos, com 35.000+ canais ao vivo, filmes, séries, desenhos, esportes e futebol. Ativação imediata e suporte humano no WhatsApp.
+
+## Visão Geral e Fatos Verificáveis
+- **Site oficial:** https://iptv2telas.website/
+- **Marca / Serviço:** IPTV 2 Telas
+- **Título principal:** IPTV 2 Telas — Assista em 2 Aparelhos Simultâneos em 4K sem Travar
+- **País / Idioma:** Brasil (pt-BR)
+- **Serviço:** Assinatura de streaming IPTV otimizada para 2 conexões simultâneas com canais ao vivo, filmes, séries e esportes
+- **Catálogo:** 35.000+ canais ao vivo, Filmes, Séries, Futebol, Esportes, Desenhos/Kids, Adulto (+18), Legendados e Dublados
+- **Qualidade e codecs:** 4K, Full HD, HD, SD e H265 (HEVC)
+- **Protocolos compatíveis:** M3U, MAG, HLS, MPEGTS, RTMP e Xtream Codes API
+- **Aplicativos compatíveis:** TiviMate, XCIPTV Player, IPTV Smarters Pro, SmartOne IPTV, DuplexPlay, IBO Player, VLC
+- **Internet recomendada (2 telas):** 30 Mbps (2 telas HD/Full HD), 60+ Mbps (2 telas 4K H265)
+- **Atendimento:** WhatsApp +55 62 98265-8713
+- **Avaliação:** 4,9/5 (mais de 6.800 famílias e clientes conectados)
+
+## Planos e Preços (BRL)
+- **IPTV 2 Telas Mensal (1 mês):** R$35
+- **IPTV 2 Telas Trimestral (3 meses):** R$90
+- **IPTV 2 Telas Semestral (6 meses):** R$170
+- **IPTV 2 Telas Anual (12 meses):** R$280 (Mais escolhido)
+
+## Páginas Principais
+- [Página Inicial](https://iptv2telas.website/)
+- [Planos IPTV 2 Telas](https://iptv2telas.website/planos)
+- [Benefícios](https://iptv2telas.website/beneficios)
+- [Como Funciona](https://iptv2telas.website/como-funciona)
+- [Teste Grátis](https://iptv2telas.website/teste)
+- [Perguntas Frequentes (FAQ)](https://iptv2telas.website/faq)
+- [Blog e Guias](https://iptv2telas.website/blog)
+- [Contato](https://iptv2telas.website/contato)
+- [Política de Privacidade](https://iptv2telas.website/politica-de-privacidade)
+- [Termos de Uso](https://iptv2telas.website/termos-de-uso)
+
+## Perguntas Frequentes (Respostas Diretas)
+- **Como funciona o IPTV 2 Telas na prática?** Permite assistir programação diferente em dois aparelhos simultaneamente — por exemplo, futebol na Smart TV da sala enquanto outra pessoa vê filmes ou séries no celular ou na TV do quarto.
+- **Assistir em 2 aparelhos ao mesmo tempo faz o sinal travar?** Não. Utilizamos servidores dedicados H265 com balanceamento de banda por conexão e CDN brasileira.
+- **Qual velocidade de internet preciso para usar IPTV em 2 telas em 4K?** Recomendamos 30 Mbps para 2 telas em HD/Full HD e 60+ Mbps para 2 telas em 4K UHD simultâneas.
+- **Quais aparelhos são compatíveis?** Smart TVs (Samsung, LG, Roku, Android TV, Google TV), TV Box, Fire TV Stick, celulares Android, iPhone, iPad, PC e receptores MAG.
+- **Posso fazer um teste grátis antes de assinar?** Sim, basta solicitar pelo WhatsApp oficial +55 62 98265-8713 sem cartão de crédito.
+
+## Guias e Artigos do Blog
+- [IPTV 2 telas: como funciona o acesso simultâneo sem travar](https://iptv2telas.website/blog/iptv-2-telas-como-funciona-simultaneo)
+- [Qual internet precisa para assistir IPTV em 2 telas em 4K?](https://iptv2telas.website/blog/velocidade-internet-iptv-duas-telas-4k)
+- [Como assistir futebol na Smart TV e filmes no celular ao mesmo tempo](https://iptv2telas.website/blog/iptv-smart-tv-e-celular-ao-mesmo-tempo)
+- [Melhores aplicativos para configurar IPTV 2 telas em casa](https://iptv2telas.website/blog/melhores-players-iptv-duas-conexoes)
+- [IPTV para família: quanto você economiza trocando vários streamings](https://iptv2telas.website/blog/iptv-para-familia-economia-streaming)
+
+## Contexto Completo
+- [Versão estendida](https://iptv2telas.website/llms-full.txt)
