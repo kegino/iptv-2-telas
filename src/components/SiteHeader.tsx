@@ -55,7 +55,7 @@ export function SiteHeader() {
               width={38}
               height={38}
               decoding="async"
-              className="size-9.5 rounded-xl shadow-sm"
+              className="size-9.5 rounded-xl shadow-sm transition-transform duration-200 hover:scale-105 drop-shadow-sm"
             />
             <span className="tracking-tight">
               IPTV <span className="text-emerald-600">2 Telas</span>
