@@ -207,7 +207,7 @@ function Index() {
                 <ul className="mt-5 flex flex-wrap gap-x-5 gap-y-2 border-t border-[#E2E8E5] pt-4 text-xs sm:text-sm font-medium text-slate-700">
                   {bullets.map((b) => (
                     <li key={b} className="inline-flex items-center gap-1.5">
-                      <CheckCircle2 className="size-4 text-emerald-600 shrink-0" aria-hidden="true" />
+                      <CheckCircle2 className="size-4 text-emerald-700 shrink-0" aria-hidden="true" />
                       {b}
                     </li>
                   ))}
@@ -262,7 +262,7 @@ function Index() {
           {/* Dual-screen callout strip */}
           <div className="mx-auto mt-8 max-w-2xl rounded-2xl border border-emerald-200 bg-white px-5 py-3.5 shadow-xs">
             <div className="flex flex-wrap items-center justify-center gap-2.5 text-center text-sm">
-              <Users className="size-4.5 text-emerald-600 shrink-0" aria-hidden="true" />
+              <Users className="size-4.5 text-emerald-700 shrink-0" aria-hidden="true" />
               <span className="font-semibold text-emerald-900">
                 Perfeito para assistir em 2 telas:
               </span>
@@ -312,7 +312,7 @@ function Index() {
                   key={step.n}
                   className="relative flex flex-col items-center text-center"
                 >
-                  <div className="relative z-10 grid size-14 place-items-center rounded-full bg-emerald-600 font-display text-lg font-bold text-white shadow-[0_10px_25px_-8px_rgba(5,150,105,0.55)] ring-4 ring-white">
+                  <div className="relative z-10 grid size-14 place-items-center rounded-full bg-emerald-700 font-display text-lg font-bold text-white shadow-[0_10px_25px_-8px_rgba(5,150,105,0.55)] ring-4 ring-white">
                     {step.n}
                   </div>
                   <div className="mt-6 w-full rounded-2xl border border-[#E2E8E5] bg-[#F7FAF8] p-6">
@@ -390,7 +390,7 @@ function Index() {
                     {post.description}
                   </p>
                   <div className="mt-4 flex items-center gap-3 text-xs text-slate-500">
-                    <span>{new Date(post.date).toLocaleDateString("pt-BR")}</span>
+                    <span>{new Date(post.date).toLocaleDateString("pt-BR", { timeZone: "UTC" })}</span>
                     <span aria-hidden="true">•</span>
                     <span className="inline-flex items-center gap-1">
                       <Clock className="size-3.5" aria-hidden="true" />

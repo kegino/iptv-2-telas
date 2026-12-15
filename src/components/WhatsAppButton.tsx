@@ -18,9 +18,9 @@ const base =
 
 const variants = {
   primary:
-    "bg-emerald-600 text-white shadow-sm hover:bg-emerald-700 hover:shadow-glow",
+    "bg-emerald-700 text-white shadow-sm hover:bg-emerald-800 hover:shadow-glow",
   whatsapp:
-    "bg-[#16A34A] text-white shadow-sm hover:bg-[#15803D] hover:shadow-glow",
+    "bg-[#15803D] text-white shadow-sm hover:bg-[#166534] hover:shadow-glow",
   secondary:
     "bg-emerald-50 text-emerald-900 border border-emerald-200 hover:bg-emerald-100",
   ghost:

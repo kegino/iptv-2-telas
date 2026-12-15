@@ -40,15 +40,15 @@ export function Hero() {
             {/* Quick trust bullets */}
             <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm text-slate-600">
               <span className="inline-flex items-center gap-1.5">
-                <CheckCircle2 className="size-4 text-emerald-600 shrink-0" aria-hidden="true" />
+                <CheckCircle2 className="size-4 text-emerald-700 shrink-0" aria-hidden="true" />
                 Smart TV + Celular juntos
               </span>
               <span className="inline-flex items-center gap-1.5">
-                <CheckCircle2 className="size-4 text-emerald-600 shrink-0" aria-hidden="true" />
+                <CheckCircle2 className="size-4 text-emerald-700 shrink-0" aria-hidden="true" />
                 Sem fidelidade
               </span>
               <span className="inline-flex items-center gap-1.5">
-                <CheckCircle2 className="size-4 text-emerald-600 shrink-0" aria-hidden="true" />
+                <CheckCircle2 className="size-4 text-emerald-700 shrink-0" aria-hidden="true" />
                 Teste grátis na hora
               </span>
             </div>
@@ -99,8 +99,8 @@ export function Hero() {
                   src={heroBg}
                   alt="Família assistindo IPTV 2 Telas em 4K simultaneamente na Smart TV e no celular sem travamentos"
                   title="IPTV 2 Telas — Streaming simultâneo em 4K para toda a família"
-                  width={1920}
-                  height={1080}
+                  width={1280}
+                  height={720}
                   decoding="async"
                   fetchPriority="high"
                   className="h-full w-full object-cover"
@@ -114,7 +114,7 @@ export function Hero() {
                 {/* Floating Glass Badge 1 — Top Left */}
                 <div className="glass-badge absolute top-3 left-3 sm:top-4 sm:left-4 rounded-2xl px-3.5 py-2.5 sm:px-4 sm:py-3">
                   <div className="flex items-center gap-2.5">
-                    <span className="grid size-8 sm:size-9 shrink-0 place-items-center rounded-xl bg-emerald-600 text-white shadow-sm">
+                    <span className="grid size-8 sm:size-9 shrink-0 place-items-center rounded-xl bg-emerald-700 text-white shadow-sm">
                       <Tv2 className="size-4 sm:size-4.5" aria-hidden="true" />
                     </span>
                     <div>

@@ -66,7 +66,7 @@ function TestePage() {
               {INCLUDES.map((item) => (
                 <li key={item} className="flex items-start gap-3 text-slate-700">
                   <CheckCircle2
-                    className="mt-0.5 size-5 shrink-0 text-emerald-600"
+                    className="mt-0.5 size-5 shrink-0 text-emerald-700"
                     aria-hidden="true"
                   />
                   <span className="text-sm sm:text-base">{item}</span>
@@ -93,7 +93,7 @@ function TestePage() {
 
           <aside className="lg:col-span-5 rounded-3xl border border-emerald-200 bg-white p-8 sm:p-10 shadow-elevated">
             <div className="inline-flex items-center gap-2 rounded-full bg-emerald-50 px-3.5 py-1 text-xs font-semibold text-emerald-800">
-              <Tv2 className="size-4 text-emerald-600" aria-hidden="true" />
+              <Tv2 className="size-4 text-emerald-700" aria-hidden="true" />
               Liberação rápida
             </div>
             <h2 className="mt-4 font-display text-2xl font-bold text-slate-900 sm:text-3xl">
@@ -101,7 +101,7 @@ function TestePage() {
             </h2>
             <ol className="mt-6 space-y-5 text-sm text-slate-600">
               <li className="flex gap-3.5">
-                <span className="grid size-7 shrink-0 place-items-center rounded-full bg-emerald-600 text-xs font-bold text-white">
+                <span className="grid size-7 shrink-0 place-items-center rounded-full bg-emerald-700 text-xs font-bold text-white">
                   1
                 </span>
                 <span>
@@ -109,7 +109,7 @@ function TestePage() {
                 </span>
               </li>
               <li className="flex gap-3.5">
-                <span className="grid size-7 shrink-0 place-items-center rounded-full bg-emerald-600 text-xs font-bold text-white">
+                <span className="grid size-7 shrink-0 place-items-center rounded-full bg-emerald-700 text-xs font-bold text-white">
                   2
                 </span>
                 <span>
@@ -117,7 +117,7 @@ function TestePage() {
                 </span>
               </li>
               <li className="flex gap-3.5">
-                <span className="grid size-7 shrink-0 place-items-center rounded-full bg-emerald-600 text-xs font-bold text-white">
+                <span className="grid size-7 shrink-0 place-items-center rounded-full bg-emerald-700 text-xs font-bold text-white">
                   3
                 </span>
                 <span>

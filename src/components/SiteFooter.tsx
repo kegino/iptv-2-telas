@@ -23,7 +23,7 @@ export function SiteFooter() {
               className="size-9.5 rounded-xl transition-transform duration-200 hover:scale-105 drop-shadow-sm"
             />
             <span>
-              IPTV <span className="text-emerald-600">2 Telas</span>
+              IPTV <span className="text-emerald-700">2 Telas</span>
             </span>
           </Link>
           <p className="mt-4 max-w-md text-sm text-slate-600 leading-relaxed">

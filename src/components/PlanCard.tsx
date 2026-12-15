@@ -70,12 +70,12 @@ export function PlanCard({ plan }: { plan: Plan }) {
       className={cn(
         "relative flex flex-col rounded-2xl bg-white p-6 sm:p-7 border transition-all duration-300 hover:-translate-y-1",
         plan.featured
-          ? "border-emerald-600 ring-2 ring-emerald-500/20 shadow-[0_20px_50px_-18px_rgba(5,150,105,0.28)]"
+          ? "border-emerald-700 ring-2 ring-emerald-500/20 shadow-[0_20px_50px_-18px_rgba(5,150,105,0.28)]"
           : "border-[#E2E8E5] shadow-[0_10px_30px_-14px_rgba(15,23,42,0.08)] hover:border-emerald-300",
       )}
     >
       {plan.badge && (
-        <span className="absolute -top-3.5 left-1/2 -translate-x-1/2 inline-flex items-center gap-1.5 whitespace-nowrap rounded-full bg-emerald-600 px-3.5 py-1 text-xs font-semibold text-white shadow-sm">
+        <span className="absolute -top-3.5 left-1/2 -translate-x-1/2 inline-flex items-center gap-1.5 whitespace-nowrap rounded-full bg-emerald-700 px-3.5 py-1 text-xs font-semibold text-white shadow-sm">
           <Star className="size-3.5 fill-current" aria-hidden="true" />
           {plan.badge}
         </span>
@@ -83,7 +83,7 @@ export function PlanCard({ plan }: { plan: Plan }) {
 
       <header className="text-center pb-5 border-b border-[#E2E8E5]">
         <div className="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 px-3 py-1 text-[11px] font-semibold text-emerald-800">
-          <Tv2 className="size-3.5 text-emerald-600" aria-hidden="true" />
+          <Tv2 className="size-3.5 text-emerald-700" aria-hidden="true" />
           Ideal para 2 telas
         </div>
         <h3 className="mt-3 font-display text-2xl font-bold text-slate-900">{plan.name}</h3>
@@ -99,7 +99,7 @@ export function PlanCard({ plan }: { plan: Plan }) {
       <ul className="mt-5 flex-1 space-y-2.5 text-sm">
         {PLAN_FEATURES.map((feature) => (
           <li key={feature} className="flex items-start gap-2.5">
-            <span className="mt-0.5 grid size-4.5 shrink-0 place-items-center rounded-full bg-emerald-50 text-emerald-600">
+            <span className="mt-0.5 grid size-4.5 shrink-0 place-items-center rounded-full bg-emerald-50 text-emerald-700">
               <Check className="size-3 stroke-[2.75]" aria-hidden="true" />
             </span>
             <span className="text-slate-600 leading-snug">{feature}</span>
