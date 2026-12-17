@@ -39,7 +39,7 @@ export const PLANS: Plan[] = [
   {
     id: "trimestral",
     name: "Trimestral",
-    price: "R$90",
+    price: "R$100",
     monthlyNote: "R$30,00/mês",
     period: "3 meses de acesso completo",
     keyword: "Plano Trimestral IPTV 2 Telas",
@@ -55,8 +55,8 @@ export const PLANS: Plan[] = [
   {
     id: "anual",
     name: "Anual",
-    price: "R$280",
-    monthlyNote: "R$23,33/mês • Economize 33%",
+    price: "R$300",
+    monthlyNote: "R$25,00/mês • Economize 33%",
     period: "12 meses de acesso completo",
     keyword: "Plano Anual IPTV 2 Telas",
     featured: true,

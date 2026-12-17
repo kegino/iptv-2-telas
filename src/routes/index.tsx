@@ -10,8 +10,8 @@ import {
   ArrowRight,
   Clock,
   CheckCircle2,
-  Users,
-} from "lucide-react";
+  Users
+        } from "lucide-react";
 import { canonicalUrl, pageMeta, SITE_URL } from "@/lib/seo";
 import { Hero } from "@/components/Hero";
 import { SectionHeading } from "@/components/SectionHeading";
@@ -33,56 +33,56 @@ const BENTO_TOP = [
     tag: "Engenharia H265",
     title: "Balanceamento de banda dedicado para 2 conexões",
     desc: "Cada tela recebe rota própria em servidores H265 no Brasil. Mesmo quando os dois aparelhos abrem canais em 4K ou jogos ao vivo simultaneamente, o sinal permanece estável e sem engasgos.",
-    bullets: ["Zero queda ao trocar de canal", "Compressão HEVC que economiza internet"],
-  },
+    bullets: ["Zero queda ao trocar de canal", "Compressão HEVC que economiza internet"]
+        },
   {
     icon: MonitorSmartphone,
     tag: "Liberdade em casa ou fora",
     title: "Smart TV na sala + Celular no quarto ou viagem",
     desc: "Não precisa disputar o controle remoto nem depender do mesmo Wi-Fi. Combine Smart TV Samsung ou LG com Android, iPhone, Fire Stick ou TV Box — duas telas rodando conteúdos independentes.",
-    bullets: ["Compatível com M3U, MAG, HLS, MPEGTS e RTMP", "Funciona no Wi-Fi e no 4G/5G"],
-  },
+    bullets: ["Compatível com M3U, MAG, HLS, MPEGTS e RTMP", "Funciona no Wi-Fi e no 4G/5G"]
+        },
 ];
 
 const BENTO_BOTTOM = [
   {
     icon: Trophy,
     title: "Futebol + Desenhos juntos",
-    desc: "Brasileirão, Libertadores, Champions e UFC na tela grande enquanto as crianças curtem canais Kids e animações em outro aparelho.",
-  },
+    desc: "Brasileirão, Libertadores, Champions e UFC na tela grande enquanto as crianças curtem canais Kids e animações em outro aparelho."
+        },
   {
     icon: Tv,
     title: "35.000+ canais em 4K",
-    desc: "Grade nacional e internacional atualizada diariamente em 4K, Full HD, HD e SD com guia de programação (EPG) organizado.",
-  },
+    desc: "Grade nacional e internacional atualizada diariamente em 4K, Full HD, HD e SD com guia de programação (EPG) organizado."
+        },
   {
     icon: Film,
     title: "Cinema e Séries VOD",
-    desc: "Milhares de filmes em lançamento e séries completas dubladas e legendadas, além da categoria adulto (+18) protegida por senha.",
-  },
+    desc: "Milhares de filmes em lançamento e séries completas dubladas e legendadas, além da categoria adulto (+18) protegida por senha."
+        },
   {
     icon: Headphones,
     title: "Suporte humano 7 dias",
-    desc: "Time real no WhatsApp todos os dias para configurar seus dois dispositivos, tirar dúvidas e renovar sem burocracia.",
-  },
+    desc: "Time real no WhatsApp todos os dias para configurar seus dois dispositivos, tirar dúvidas e renovar sem burocracia."
+        },
 ];
 
 const STEPS = [
   {
     n: "01",
     title: "Escolha seu plano ou teste grátis",
-    desc: "Selecione o plano ideal (mensal, trimestral, semestral ou anual) ou solicite um teste gratuito no WhatsApp sem cartão.",
-  },
+    desc: "Selecione o plano ideal (mensal, trimestral, semestral ou anual) ou solicite um teste gratuito no WhatsApp sem cartão."
+        },
   {
     n: "02",
     title: "Receba os dados em minutos",
-    desc: "Após a confirmação via Pix, cartão ou boleto, nossa equipe libera suas credenciais e indica o melhor player para cada aparelho.",
-  },
+    desc: "Após a confirmação via Pix, cartão ou boleto, nossa equipe libera suas credenciais e indica o melhor player para cada aparelho."
+        },
   {
     n: "03",
     title: "Conecte suas 2 telas em 4K",
-    desc: "Insira a lista na Smart TV, celular, TV Box ou Fire Stick e comece a assistir programação simultânea sem travamentos.",
-  },
+    desc: "Insira a lista na Smart TV, celular, TV Box ou Fire Stick e comece a assistir programação simultânea sem travamentos."
+        },
 ];
 
 export const Route = createFileRoute("/")({
@@ -91,8 +91,8 @@ export const Route = createFileRoute("/")({
       title: TITLE,
       description: DESCRIPTION,
       path: "/",
-      image: "/og-image.webp",
-    }),
+      image: "/og-image.webp"
+        }),
     links: [
       { rel: "canonical", href: canonicalUrl("/") },
       { rel: "preload", as: "image", href: heroBg, fetchpriority: "high" } as any,
@@ -108,17 +108,11 @@ export const Route = createFileRoute("/")({
           brand: { "@type": "Brand", name: "IPTV 2 Telas" },
           description: DESCRIPTION,
           image: `${SITE_URL}/og-image.webp`,
-          aggregateRating: {
-            "@type": "AggregateRating",
-            ratingValue: "4.9",
-            bestRating: "5",
-            reviewCount: "6840",
-          },
           offers: {
             "@type": "AggregateOffer",
             priceCurrency: "BRL",
             lowPrice: "35",
-            highPrice: "280",
+            highPrice: "300",
             offerCount: PLANS.length,
             url: `${SITE_URL}/planos`,
             availability: "https://schema.org/InStock",
@@ -128,11 +122,11 @@ export const Route = createFileRoute("/")({
               price: p.price.replace(/[^\d]/g, ""),
               priceCurrency: "BRL",
               url: `${SITE_URL}/planos`,
-              availability: "https://schema.org/InStock",
-            })),
-          },
-        }),
-      },
+              availability: "https://schema.org/InStock"
+        }))
+        }
+        })
+        },
       {
         type: "application/ld+json",
         children: JSON.stringify({
@@ -141,10 +135,10 @@ export const Route = createFileRoute("/")({
           mainEntity: HOME_FAQ.map((f) => ({
             "@type": "Question",
             name: f.q,
-            acceptedAnswer: { "@type": "Answer", text: f.a },
-          })),
-        }),
-      },
+            acceptedAnswer: { "@type": "Answer", text: f.a }
+        }))
+        })
+        },
       {
         type: "application/ld+json",
         children: JSON.stringify({
@@ -155,14 +149,14 @@ export const Route = createFileRoute("/")({
             "@type": "ListItem",
             position: i + 1,
             url: `${SITE_URL}/blog/${p.slug}`,
-            name: p.title,
-          })),
+            name: p.title
+        }))
+        })
+        },
+    ]
         }),
-      },
-    ],
-  }),
-  component: Index,
-});
+  component: Index
+        });
 
 function Index() {
   return (

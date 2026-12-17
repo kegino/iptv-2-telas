@@ -8,7 +8,7 @@ import { WhatsAppButton } from "@/components/WhatsAppButton";
 
 const TITLE = "Planos IPTV 2 Telas — Preços a partir de R$35/mês em 4K";
 const DESCRIPTION =
-  "Escolha seu plano IPTV 2 Telas: mensal R$35, trimestral R$90, semestral R$170 e anual R$280. 35.000+ canais, 4K H265, filmes, séries e futebol sem travar.";
+  "Escolha seu plano IPTV 2 Telas: mensal R$35, trimestral R$100, semestral R$170 e anual R$300. 35.000+ canais, 4K H265, filmes, séries e futebol sem travar.";
 
 export const Route = createFileRoute("/planos")({
   head: () => ({

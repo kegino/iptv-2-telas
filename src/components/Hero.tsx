@@ -72,16 +72,10 @@ export function Hero() {
 
             {/* Social Proof Row */}
             <div className="mt-8 flex flex-wrap items-center gap-4 border-t border-[#E2E8E5] pt-6">
-              <div className="flex items-center gap-1" aria-label="Avaliação 4,9 de 5 estrelas">
-                {Array.from({ length: 5 }).map((_, i) => (
-                  <Star key={i} className="size-4.5 fill-[#F59E0B] text-[#F59E0B]" aria-hidden="true" />
-                ))}
-                <span className="ml-1.5 font-display text-sm font-bold text-slate-900">4,9/5</span>
-              </div>
+              
               <span className="hidden sm:inline text-slate-300" aria-hidden="true">|</span>
               <p className="text-sm text-slate-600">
-                Mais de <strong className="font-semibold text-slate-900">6.800 famílias e clientes conectados</strong>
-              </p>
+                2 telas simultâneas inclusas e teste grátis de 4 horas sem cartão</p>
             </div>
           </div>
 

@@ -13,7 +13,7 @@ const STEPS = [
   {
     n: "01",
     t: "Escolha seu plano ou peça teste grátis",
-    d: "Você pode escolher entre mensal (R$35), trimestral (R$90), semestral (R$170) ou anual (R$280) — ou começar com um teste grátis sem compromisso.",
+    d: "Você pode escolher entre mensal (R$35), trimestral (R$100), semestral (R$170) ou anual (R$300) — ou começar com um teste grátis sem compromisso.",
   },
   {
     n: "02",
